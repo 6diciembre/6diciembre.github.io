@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html class="fondo">
+<head>
+	<meta charset="utf-8" />
+	<title>¿Qué día es? — Día de la Constitución</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Birthstone&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+	<link type="text/css" rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<nav class="topnav">
+		<div class="container nav-inner">
+			<h1 class="nav">Día de la Constitución</h1>
+			<ul class="nav-list">
+				<li><a class="nav-link" href="../">Inicio</a></li>
+				<li><a class="nav-link" href="../dia/">¿Qué día es?</a></li>
+				<li><a class="nav-link" href="../que-recuerda/">¿Qué se recuerda?</a></li>
+				<li><a class="nav-link" href="../linea-del-tiempo/">Línea del tiempo</a></li>
+				<li><a class="nav-link" href="../actividades/">Actividades</a></li>
+				<li><a class="nav-link" href="../fuentes/">Fuentes</a></li>
+			</ul>
+		</div>
+	</nav>
+
+	<main class="container">
+		<section class="subpage-hero" style="margin-top:12px">
+			<div class="hero-text">
+				<h2 class="tit">Resultados del referéndum (1978)</h2>
+				<p class="grande">En pocas palabras: el referéndum del 6 de diciembre aprobó la Constitución. Aquí tienes el porcentaje de votos</p>
+			</div>
+			<div class="hero-actions">
+				<a class="btn-outline" href="../linea-del-tiempo/">Ver contexto histórico</a>
+			</div>
+		</section>
+
+		<section style="padding:28px 0;">
+			<h2 class="tit">¿Qué día es y cuáles fueron los resultados?</h2>
+			<p class="grande">El Día de la Constitución se conmemora el 6 de diciembre, por la aprobación en referéndum de la Constitución española el 6 de diciembre de 1978. Fue un momento clave en la transición</p>
+			<p class="grande"><strong>Resultados del referéndum:</strong> 91,8% Sí — 8,2% No</p>
+		</section>
+
+		<section class="chart-card" aria-labelledby="chart-title" style="padding-bottom:28px;">
+			<h3 id="chart-title" class="tit">Porcentaje de votos del referendum</h3>
+			
+
+			<div class="chart-row">
+				<canvas id="referendumChart" class="chart-canvas" width="400" height="400" aria-label="Gráfico de resultados del referéndum"></canvas>
+
+				<div class="legend" aria-hidden="false">
+					<div class="legend-item yes"><span class="swatch" style="background:#c82333"></span><div><div class="legend-label">Sí</div><div class="value">—</div></div></div>
+					<div class="legend-item no"><span class="swatch" style="background:#f7b500"></span><div><div class="legend-label">No</div><div class="value">—</div></div></div>
+				</div>
+			</div>
+
+			
+		</section>
+
+		
+
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	<script type="text/javascript" src="../js/script.js"></script>
+</body>
+</html>
